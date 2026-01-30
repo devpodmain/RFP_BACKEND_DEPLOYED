@@ -1,0 +1,28 @@
+# -------------------------
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Virtual environments (both root and Backend folder)
+.venv/
+venv/
+Backend/venv/
+
+# Environment files
+.env
+
+# Logs & coverage
+*.log
+.coverage
+htmlcov/
+
+# OS/IDE files
+.DS_Store
+.idea/
+.vscode/
+
+# Build/Dist artifacts
+dist/
+build/

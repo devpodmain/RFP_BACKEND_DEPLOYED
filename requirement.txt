@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-dotenv
+httpx
+google-generativeai
+anyio
+supabase
+pydantic
+fpdf
+requests
+pyjwt
+
+# or just run this command
+pip install fastapi uvicorn python-dotenv httpx google-generativeai anyio supabase pydantic fpdf requests pyjwt
